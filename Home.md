@@ -1,1 +1,1 @@
-Welcome to the spring-boot-starter-grpc wiki!
+轻量级跨语言 RPC 框架，无需定义 proto 文件，快速集成。
